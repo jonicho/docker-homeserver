@@ -17,6 +17,21 @@ services:
         read_only: true
         bind:
           create_host_path: false
+      - type: bind
+        source: ./patch-matter.py
+        target: /patch-matter.py
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: tmpfs
+        target: /patched-integrations
+    # See patch-matter.py. On failure, the built-in Matter integration is used.
+    entrypoint:
+      [
+        "/bin/sh",
+        "-c",
+        "python3 /patch-matter.py || rm -rf /config/custom_components/matter; exec /init",
+      ]
     environment:
       TZ: ${TZ:?}
 
