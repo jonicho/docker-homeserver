@@ -1,7 +1,7 @@
 services:
   vpn:
     container_name: qbittorrent_vpn
-    image: thrnz/docker-wireguard-pia:20261101_master_fa258fb@sha256:438c5f910689ee094e0532f296044c0bbcaf15d43490fe241ecf7fe6747ac20d
+    image: thrnz/docker-wireguard-pia:20261201_master_fa258fb@sha256:084cdc054e078d886f047ffc5941161ccf4f7897288246eb35cdd68f76b334ad
     restart: unless-stopped
     volumes:
       - type: bind
