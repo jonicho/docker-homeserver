@@ -1,7 +1,7 @@
 services:
   librespeed:
     container_name: librespeed
-    image: ghcr.io/librespeed/speedtest:6.3.1@sha256:bc34bf69b6c102b23ab81b6e77beb7cce321fb0d3be33ec6e80edef3e9dd8bab
+    image: ghcr.io/librespeed/speedtest:6.3.2-alpine@sha256:59c88999a366d7a870b98bc9e5899c5b3888fe067205b1ef9097b3d0f34d22f3
     restart: unless-stopped
     environment:
       MODE: standalone
