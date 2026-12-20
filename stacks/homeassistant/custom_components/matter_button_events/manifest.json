@@ -1,0 +1,8 @@
+{
+  "domain": "matter_button_events",
+  "name": "Matter button press/release events",
+  "version": "0.1.0",
+  "after_dependencies": [
+    "matter"
+  ]
+}
